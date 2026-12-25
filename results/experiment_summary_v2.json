@@ -1,0 +1,158 @@
+{
+  "experiment_title": "V2 SINTA 2: Cross-Domain Sentiment Generalization & Mitigation (IndoNLU SmSA -> YouTube PP Tunas 2026)",
+  "environment": {
+    "python_version": "3.13.18",
+    "device": "cuda",
+    "gpu_name": "Tesla T4 (15.6 GB VRAM)",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "n_bootstrap": 2000
+  },
+  "data_audit": {
+    "youtube_gold_sha256": "ac92820284801931e667f96141e6c881523a8aac787f34b87f34d54cfe0b9b2a",
+    "smsa_counts": {
+      "train": 11000,
+      "valid": 1260,
+      "test": 500
+    },
+    "youtube_ood_n": 700,
+    "label_shift": {
+      "ID_vs_Train_JSD": 0.1463,
+      "ID_vs_Train_TVD": 0.1673,
+      "OOD_vs_Train_JSD": 0.4865,
+      "OOD_vs_Train_TVD": 0.5118
+    },
+    "triangulation_3raters": {
+      "raters": [
+        "Human (Peneliti Utama, blind pre-adjudication)",
+        "Claude Sonnet 5.5",
+        "LLM-2 (ChatGPT)"
+      ],
+      "file_sha256": {
+        "anotasi_kappa_140_rekan_blank": "abab9bd8cecb69615c6cfc4bdefa2b51d181c28f2511cd42db434054a1ce19f2",
+        "anotasi_kappa_140_llm_claude": "2a1f13429dc4ce206db22f691b20b529c051d52c82ac4fd25cc185a8e2cf1cef",
+        "anotasi_kappa_140_llm2_chatgpt": "9af26b35843d450b3f7596ceb8f98ff8e340bfa6a072ef77abd5715d7d17ef66"
+      },
+      "pairwise_4class_n140": {
+        "Human_vs_Claude": {
+          "exact_pct": 92.14,
+          "kappa": 0.845,
+          "ci95": [
+            0.7481,
+            0.9228
+          ],
+          "pos_neg_conflicts": 0
+        },
+        "Human_vs_LLM2": {
+          "exact_pct": 80.71,
+          "kappa": 0.6175,
+          "ci95": [
+            0.4987,
+            0.7307
+          ],
+          "pos_neg_conflicts": 2
+        },
+        "Claude_vs_LLM2": {
+          "exact_pct": 85.0,
+          "kappa": 0.6964,
+          "ci95": [
+            0.5845,
+            0.8001
+          ],
+          "pos_neg_conflicts": 2
+        }
+      },
+      "pairwise_3class": {
+        "Human_vs_Claude": {
+          "n": 130,
+          "exact_pct": 93.85,
+          "kappa": 0.8617,
+          "ci95": [
+            0.7572,
+            0.9451
+          ],
+          "weighted_quad": 0.922
+        },
+        "Human_vs_LLM2": {
+          "n": 133,
+          "exact_pct": 81.2,
+          "kappa": 0.5879,
+          "ci95": [
+            0.4596,
+            0.7098
+          ],
+          "weighted_quad": 0.7501
+        },
+        "Claude_vs_LLM2": {
+          "n": 130,
+          "exact_pct": 87.69,
+          "kappa": 0.7176,
+          "ci95": [
+            0.6046,
+            0.8274
+          ],
+          "weighted_quad": 0.8231
+        }
+      },
+      "three_rater_4class_n140": {
+        "fleiss_kappa": 0.7192,
+        "fleiss_ci95": [
+          0.6295,
+          0.7993
+        ],
+        "krippendorff_nominal": 0.7199,
+        "kripp_nom_ci95": [
+          0.6304,
+          0.7998
+        ],
+        "unanimous_pct": 79.29,
+        "majority_ge2_pct": 99.29
+      },
+      "three_rater_3class_n130": {
+        "fleiss_kappa": 0.7234,
+        "fleiss_ci95": [
+          0.6303,
+          0.8095
+        ],
+        "krippendorff_nominal": 0.7241,
+        "kripp_nom_ci95": [
+          0.6312,
+          0.81
+        ],
+        "krippendorff_ordinal": 0.856,
+        "kripp_ord_ci95": [
+          0.7676,
+          0.9226
+        ],
+        "unanimous_pct": 81.54,
+        "majority_ge2_pct": 100.0
+      },
+      "adjudication_log": {
+        "reviewed": 11,
+        "revisions_adopted": 4,
+        "human_retained": 7
+      }
+    }
+  },
+  "best_zeroshot_ood700": {
+    "model": "IndoBERTweet",
+    "prep": "P0",
+    "ood_macro_f1_mean": 0.5366,
+    "ood_macro_f1_sd": 0.0038,
+    "id_macro_f1_mean": 0.9183,
+    "ood_ece_mean": 0.215
+  },
+  "best_fewshot_locked350": {
+    "model": "IndoBERT",
+    "prep": "P1+",
+    "k0_macro_f1_mean": 0.4402,
+    "k350_macro_f1_mean": 0.6668,
+    "k350_macro_f1_sd": 0.0121,
+    "recovery_delta_macro_f1": 0.2266,
+    "k0_ece_mean": 0.2756,
+    "k350_ece_mean": 0.1558
+  }
+}

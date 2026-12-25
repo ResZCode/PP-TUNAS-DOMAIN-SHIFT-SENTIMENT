@@ -1,0 +1,35 @@
+﻿Family,Comparison,f1_A,f1_B,delta_macro_f1,delta_ci95_lo,delta_ci95_hi,bootstrap_p,McNemar_b,McNemar_c,McNemar_p,McNemar_OR,Bootstrap_p_Holm,McNemar_p_Holm,Sig_Boot_005,Sig_McNemar_005
+Preprocessing_Ablation_OOD700,LogReg: P1+ vs P0,0.4112,0.441,-0.0299,-0.0731,0.013,0.17091,51,48,0.84069,1.062,1.0,1.0,False,False
+Preprocessing_Ablation_OOD700,LogReg: P1+ vs P1,0.4112,0.412,-0.0008,-0.03,0.0294,0.93153,18,19,1.0,0.949,1.0,1.0,False,False
+Preprocessing_Ablation_OOD700,LogReg: P1+ vs P2,0.4112,0.3979,0.0133,-0.0341,0.0647,0.58871,121,79,0.00374,1.528,1.0,0.0449,False,True
+Preprocessing_Ablation_OOD700,LogReg: P0 vs P2,0.441,0.3979,0.0432,-0.0032,0.0906,0.07196,127,88,0.00955,1.441,0.8036,0.09554,False,False
+Preprocessing_Ablation_OOD700,LinearSVM: P1+ vs P0,0.425,0.4576,-0.0326,-0.0672,0.0039,0.07496,42,40,0.91207,1.049,0.8036,1.0,False,False
+Preprocessing_Ablation_OOD700,LinearSVM: P1+ vs P1,0.425,0.425,0.0,-0.0272,0.033,0.95652,15,21,0.40466,0.721,1.0,1.0,False,False
+Preprocessing_Ablation_OOD700,LinearSVM: P1+ vs P2,0.425,0.4016,0.0234,-0.0187,0.0674,0.29585,99,63,0.00596,1.567,1.0,0.06558,False,False
+Preprocessing_Ablation_OOD700,LinearSVM: P0 vs P2,0.4576,0.4016,0.056,0.0094,0.1021,0.02399,109,75,0.01498,1.45,0.31184,0.13485,False,False
+Preprocessing_Ablation_OOD700,IndoBERT: P1+ vs P0,0.4452,0.4644,-0.0192,-0.0567,0.0178,0.29885,40,47,0.52005,0.853,1.0,1.0,False,False
+Preprocessing_Ablation_OOD700,IndoBERT: P1+ vs P1,0.4452,0.4755,-0.0302,-0.0657,0.0042,0.10295,31,35,0.71192,0.887,0.92654,1.0,False,False
+Preprocessing_Ablation_OOD700,IndoBERT: P1+ vs P2,0.4452,0.3995,0.0457,-0.004,0.0896,0.06697,130,64,0.0,2.023,0.8036,4e-05,False,True
+Preprocessing_Ablation_OOD700,IndoBERT: P0 vs P2,0.4644,0.3995,0.0649,0.0144,0.1124,0.01399,131,58,0.0,2.248,0.1959,0.0,False,True
+Preprocessing_Ablation_OOD700,IndoBERTweet: P1+ vs P0,0.5332,0.5402,-0.007,-0.0389,0.0234,0.68866,35,32,0.80697,1.092,1.0,1.0,False,False
+Preprocessing_Ablation_OOD700,IndoBERTweet: P1+ vs P2,0.5332,0.3992,0.134,0.0847,0.1861,0.001,108,43,0.0,2.494,0.01599,0.0,True,True
+Preprocessing_Ablation_OOD700,IndoBERTweet: P0 vs P2,0.5402,0.3992,0.141,0.0922,0.1905,0.001,103,41,0.0,2.494,0.01599,1e-05,True,True
+Preprocessing_Ablation_OOD700,XLM-RoBERTa: P1+ vs P0,0.5082,0.5,0.0082,-0.0257,0.0404,0.64968,38,34,0.72367,1.116,1.0,1.0,False,False
+Architecture_Comparison_P0,IndoBERTweet(P0) vs IndoBERT(P0),0.5402,0.4644,0.0758,0.0336,0.1195,0.003,63,29,0.00058,2.153,0.01199,0.0029,True,True
+Architecture_Comparison_P0,IndoBERTweet(P0) vs XLM-RoBERTa(P0),0.5402,0.5,0.0403,0.0036,0.0762,0.03298,68,36,0.00237,1.877,0.09895,0.0093,False,True
+Architecture_Comparison_P0,IndoBERT(P0) vs XLM-RoBERTa(P0),0.4644,0.5,-0.0355,-0.0753,0.005,0.09195,55,57,0.92472,0.965,0.18391,1.0,False,False
+Architecture_Comparison_P0,IndoBERTweet(P0) vs LinearSVM(P0),0.5402,0.4576,0.0827,0.0286,0.1378,0.002,102,62,0.00232,1.64,0.01,0.0093,True,True
+Architecture_Comparison_P0,IndoBERT(P0) vs LinearSVM(P0),0.4644,0.4576,0.0069,-0.0451,0.0607,0.8036,82,76,0.69079,1.078,0.8036,1.0,False,False
+Architecture_Comparison_P1+,IndoBERTweet(P1+) vs IndoBERT(P1+),0.5332,0.4452,0.088,0.0511,0.1281,0.001,63,19,0.0,3.256,0.005,1e-05,True,True
+Architecture_Comparison_P1+,IndoBERTweet(P1+) vs XLM-RoBERTa(P1+),0.5332,0.5082,0.025,-0.0121,0.0627,0.18191,59,28,0.0013,2.088,0.36382,0.0039,False,True
+Architecture_Comparison_P1+,IndoBERT(P1+) vs XLM-RoBERTa(P1+),0.4452,0.5082,-0.0629,-0.1011,-0.0234,0.003,38,51,0.20337,0.748,0.009,0.40675,True,False
+Architecture_Comparison_P1+,IndoBERTweet(P1+) vs LinearSVM(P1+),0.5332,0.425,0.1082,0.0524,0.1631,0.001,83,42,0.00035,1.965,0.005,0.00139,True,True
+Architecture_Comparison_P1+,IndoBERT(P1+) vs LinearSVM(P1+),0.4452,0.425,0.0203,-0.0288,0.0712,0.43878,57,60,0.85331,0.95,0.43878,0.85331,False,False
+FewShot_Mitigation_Locked350,IndoBERT(P0): k=100 vs k=0,0.5671,0.4772,0.0899,0.0418,0.1382,0.001,27,12,0.02497,2.2,0.008,0.12487,True,False
+FewShot_Mitigation_Locked350,IndoBERT(P0): k=350 vs k=0,0.6543,0.4772,0.1771,0.115,0.2433,0.001,44,14,0.00014,3.069,0.008,0.00098,True,True
+FewShot_Mitigation_Locked350,IndoBERT(P1+): k=100 vs k=0,0.5435,0.4384,0.1051,0.0537,0.1563,0.001,27,7,0.00112,3.667,0.008,0.00672,True,True
+FewShot_Mitigation_Locked350,IndoBERT(P1+): k=350 vs k=0,0.6712,0.4384,0.2327,0.175,0.2969,0.001,51,7,0.0,6.867,0.008,0.0,True,True
+FewShot_Mitigation_Locked350,IndoBERTweet(P0): k=100 vs k=0,0.5784,0.5285,0.0499,0.0003,0.1021,0.05097,16,13,0.71035,1.222,0.10195,1.0,False,False
+FewShot_Mitigation_Locked350,IndoBERTweet(P0): k=350 vs k=0,0.6365,0.5285,0.108,0.042,0.176,0.002,30,21,0.26262,1.419,0.008,0.78785,True,False
+FewShot_Mitigation_Locked350,IndoBERTweet(P1+): k=100 vs k=0,0.548,0.5252,0.0228,-0.0214,0.0726,0.31584,10,12,0.83181,0.84,0.31584,1.0,False,False
+FewShot_Mitigation_Locked350,IndoBERTweet(P1+): k=350 vs k=0,0.6311,0.5252,0.1059,0.0344,0.1741,0.005,33,19,0.07142,1.718,0.01499,0.28569,True,False

@@ -1,0 +1,8 @@
+﻿Skema,Penilai,Exact_Pct,Statistik,Nilai,CI95_Lo,CI95_Hi
+Pairwise 4-Class (n=140),Human (blind) vs Claude 5.5,92.14,Cohen Kappa,0.845,0.7481,0.9228
+Pairwise 4-Class (n=140),Human (blind) vs LLM-2 (ChatGPT),80.71,Cohen Kappa,0.6175,0.4987,0.7307
+Pairwise 4-Class (n=140),Claude 5.5 vs LLM-2 (ChatGPT),85.0,Cohen Kappa,0.6964,0.5845,0.8001
+Pairwise 3-Class (n=130),Human (blind) vs Claude 5.5,93.85,Cohen Kappa (Quad=0.9220),0.8617,0.7572,0.9451
+3-Rater 4-Class (n=140),Human + Claude + LLM-2,79.29,Fleiss Kappa / Krippendorff Nom,0.7192,0.6295,0.7993
+3-Rater 3-Class (n=130),Human + Claude + LLM-2,81.54,Fleiss Kappa,0.7234,0.6303,0.8095
+3-Rater 3-Class (n=130),Human + Claude + LLM-2,100.0,Krippendorff Alpha (Ordinal),0.856,0.7676,0.9226
