@@ -1,0 +1,16 @@
+# Preprocessing module and unit tests
+PySastrawi
+pytest
+
+# Full experiment notebook (Google Colab T4 already provides most of these)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+sentencepiece
+transformers
+# For a local CUDA build, install torch from https://pytorch.org first
+torch

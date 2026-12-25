@@ -1,0 +1,27 @@
+# Raw comments must never be committed
+data/
+*youtube_ood_gold_700*.csv
+youtube_ood_locked_test_350.csv
+anotasi_*.csv
+
+# Model checkpoints and notebook outputs
+tmp_ckpts_v2/
+outputs_v2/
+*.pt
+*.bin
+*.safetensors
+NLP_PP_Tunas_V2_SINTA2_Outputs.zip
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and OS files
+.env
+kaggle.json
+.DS_Store
+Thumbs.db
